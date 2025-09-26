@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/symbiotic-cards/static/css/main.b3b4e371.css",
+    "main.js": "/symbiotic-cards/static/js/main.2f1f9cb0.js",
+    "static/js/453.f9b17986.chunk.js": "/symbiotic-cards/static/js/453.f9b17986.chunk.js",
+    "index.html": "/symbiotic-cards/index.html",
+    "main.b3b4e371.css.map": "/symbiotic-cards/static/css/main.b3b4e371.css.map",
+    "main.2f1f9cb0.js.map": "/symbiotic-cards/static/js/main.2f1f9cb0.js.map",
+    "453.f9b17986.chunk.js.map": "/symbiotic-cards/static/js/453.f9b17986.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b3b4e371.css",
+    "static/js/main.2f1f9cb0.js"
+  ]
+}
